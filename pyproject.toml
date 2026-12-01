@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lone-wolf-transformers"
+version = "0.1.0"
+description = "Stream MySQL tables to JSON with an asynchronous Python API"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["aiomysql>=0.3.2,<0.4", "PyMySQL[rsa]>=1.1,<2"]
+
+[project.scripts]
+transformers-db = "transformers.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Lone-wolf-studio/Transformers"
+
+[tool.setuptools.packages.find]
+include = ["transformers*"]
